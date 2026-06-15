@@ -1,0 +1,46 @@
+Movie,Genre,Description,Rating,Year
+Inception,Sci-Fi|Action|Thriller,A thief who enters dreams and steals secrets,8.8,2010
+Interstellar,Sci-Fi|Adventure|Drama,A team travels through a wormhole in space,8.6,2014
+The Dark Knight,Action|Crime|Drama,A vigilante fights crime in Gotham City,9.0,2008
+Avengers,Action|Adventure|Sci-Fi,Superheroes team up to save the world,8.0,2012
+Titanic,Romance|Drama,A love story on the doomed ship,7.8,1997
+The Notebook,Romance|Drama,A touching love story spanning years,7.9,2004
+Joker,Drama|Crime,A failed comedian becomes Gotham’s clown prince of crime,8.5,2019
+Parasite,Thriller|Drama,A poor family infiltrates a wealthy household,8.6,2019
+The Matrix,Action|Sci-Fi,A computer hacker learns about reality and rebellion,8.7,1999
+Avatar,Action|Adventure|Sci-Fi,A paraplegic Marine explores Pandora,7.8,2009
+Baahubali: The Beginning,Action|Fantasy|Drama,A prince rises against odds to claim his kingdom,8.1,2015
+Baahubali 2: The Conclusion,Action|Drama|Fantasy,The epic conclusion of the Baahubali saga,8.2,2017
+Mankatha,Action|Thriller|Crime,A gambler and his gang plan a heist,7.7,2011
+Master,Action|Drama|Thriller,A professor battles a ruthless gangster,7.9,2021
+Vikram,Action|Thriller|Crime,A black-ops squad hunts down masked killers,8.4,2022
+96,Romance|Drama,A touching reunion of childhood sweethearts,8.6,2018
+Vinnaithaandi Varuvaayaa,Romance|Drama,A young man falls for a woman from a different background,8.0,2010
+Kaithi,Action|Thriller|Crime,A released prisoner saves cops from a drug mafia,8.5,2019
+Asuran,Action|Drama|Thriller,A farmer avenges injustice faced by his family,8.6,2019
+Soorarai Pottru,Drama|Biography,The story of GR Gopinath who founded Air Deccan,8.7,2020
+Alaipayuthey,Romance|Drama,Young lovers struggle after marriage,8.3,2000
+Petta,Action|Drama, A hostel warden’s hidden past returns,7.3,2019
+Jai Bhim,Drama|Crime|Social,A lawyer fights for tribal justice,9.3,2021
+Enthiran,Sci-Fi|Action|Drama,A scientist builds a humanoid robot with emotions,7.1,2010
+2.0,Sci-Fi|Action|Thriller,A battle between Chitti and an evil force,6.9,2018
+Mersal,Action|Thriller|Drama,A doctor exposes medical corruption,7.7,2017
+Thuppakki,Action|Thriller,A army captain hunts down sleeper cells in Mumbai,8.0,2012
+Theri,Action|Drama, A cop goes undercover to protect his daughter,7.6,2016
+Anniyan,Action|Psychological Thriller|Drama,A man with multiple personalities delivers justice,8.3,2005
+Visaranai,Crime|Thriller|Drama,Four labourers are falsely accused of crimes,8.5,2015
+Ratsasan,Thriller|Crime,A cop tracks down a psychotic killer targeting schoolgirls,8.4,2018
+Super Deluxe,Drama|Dark Comedy,Four stories intertwine in unexpected ways,8.4,2019
+Thani Oruvan,Action|Thriller|Crime,A cop takes on a brilliant scientist who manipulates society,8.5,2015
+Kabali,Action|Drama,A gangster returns from prison to reclaim his life,6.8,2016
+Karnan,Action|Drama|Social,A young villager fights oppression,8.2,2021
+Pariyerum Perumal,Drama|Social,A low-caste law student struggles against discrimination,8.7,2018
+Vada Chennai,Crime|Drama,The rise of a carrom player in the underworld,8.4,2018
+# Extract all genres
+all_genres = set()
+
+for genres in movies_df['Genre']:
+    for g in genres.split("|"):
+        all_genres.add(g.lower())
+
+all_genres = list(all_genres)
